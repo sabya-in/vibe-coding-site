@@ -1,0 +1,7 @@
+{
+  "name": "GAIMvantage: Sales Intel",
+  "description": "AI Revenue Intelligence & Performance Coach transforming sales calls into actionable insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
